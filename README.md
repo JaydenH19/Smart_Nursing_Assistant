@@ -8,7 +8,7 @@ Naam: Jayden Herbrink Studentnummer: 97096023
 
 Wat ga ik bouwen?
 
-Ik ga samen met mijn medestudent Luca van de Laar een kleine webapplicatie maken die verpleegkundigen helpt bepalen welke patiënt het eerst aandacht nodig heeft. De verpleegkundige voert de metingen van een patiënt in, zoals hartslag, temperatuur, zuurstofsaturatie en bloeddruk. Een machine learning model berekent daarna een risicoscore. Een dashboard toont de patiënten gesorteerd op die score.
+Ik ga samen met mijn vriend Luca van de Laar een kleine webapplicatie maken die verpleegkundigen helpt bepalen welke patiënt het eerst aandacht nodig heeft. De verpleegkundige voert de metingen van een patiënt in, zoals hartslag, temperatuur, zuurstofsaturatie en bloeddruk. Een machine learning model berekent daarna een risicoscore. Een dashboard toont de patiënten gesorteerd op die score.
 
 Luca bouwt de backend (in Go) en API, de database, de webinterface en de serveromgeving. Ik ben verantwoordelijk voor het onderzoek en het machine learning gedeelte:
 
@@ -48,8 +48,6 @@ Startdatum: 20 november 2026 Einddatum: 30 januari 2027 (eindevaluatie)
 Leerdoelen
 
 Mijn leerdoelen voor dit project zijn: Onderzoek doen naar een werkveld en dat vertalen naar keuzes in software Een machine learning model trainen en evalueren, en uitleggen waarom ik die meetmethode kies Samenwerken met afspraken, overleg en feedback, en dat vastleggen Werken met branches, pull requests en duidelijke commitberichten Software testen met geautomatiseerde tests
-
-Motiverende quote: [kies zelf een quote]
 
 Werkprocessen
 
